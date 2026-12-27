@@ -1322,7 +1322,7 @@ html.motion-opening-loading:not(.motion-opening-entered) #home .kicker,html.moti
  .mcr-lens-controls{gap:6px}
  .mcr-chart-legend{justify-content:flex-start;gap:8px;font-size:9px}
  .mcr-chart-note{font-size:10px}
- .mcr-orbit{min-height:330px;aspect-ratio:1.02}
+ .mcr-orbit{min-height:330px;width:100%;max-width:100%;aspect-ratio:auto}
  .mcr-orbit-node{width:41%;min-height:76px;padding:8px}
  .mcr-orbit-node strong{font-size:16px}
  .mcr-orbit-node:hover{transform:translate(-50%,-50%)}
@@ -1862,6 +1862,9 @@ html.km-has-rail .ms-folio {display:none}
 /* Ten folios, intentionally two physical rows. Compact controls retain full accessible labels. */
 .crf-tab:nth-child(-n+5){border-bottom:1px solid #506950}
 @media(max-width:490px){.crf-rack{gap:7px 3px}.crf-tab{min-height:54px;padding:5px 3px 8px}.crf-tab-field{display:none}.crf-tab-word{font-size:clamp(9px,2.6vw,11px);overflow-wrap:anywhere}}
+
+/* Compact phones: avoid mid-word folio-label breaks. */
+@media(max-width:360px){.crf-rack{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px 3px}.crf-tab{border-bottom:1px solid #506950;min-height:48px}.crf-tab-word{overflow-wrap:normal}}
 
 </style><style>
 .signature .cleavage-mark{display:block;width:42px;height:42px;flex:0 0 42px;overflow:visible;color:var(--ink)}
